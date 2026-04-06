@@ -1,0 +1,23 @@
+
+> sovereign-game@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.1.7
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.0.2:3000
+
+ ✓ Starting...
+ ✓ Ready in 1785ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.6s (738 modules)
+ GET / 200 in 6232ms
+ ○ Compiling /game/dashboard ...
+ ✓ Compiled /game/dashboard in 1371ms (811 modules)
+ GET /game/dashboard 200 in 1593ms
+ GET /game/dashboard 200 in 61ms
+ ✓ Compiled /game/economy in 335ms (799 modules)
+ GET /game/economy 200 in 445ms
+ ✓ Compiled /game/military in 316ms (801 modules)
+ GET /game/military 200 in 390ms
+ ✓ Compiled /game/technology in 291ms (803 modules)
+ GET /game/technology 200 in 359ms
