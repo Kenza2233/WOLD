@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
+import { useGame } from "@/context/GameContext";
 import {
   LayoutDashboard,
   TrendingUp,
@@ -43,6 +44,9 @@ const menuItems = [
 export function Sidebar({ className }: { className?: string }) {
   const [collapsed, setCollapsed] = React.useState(false);
   const pathname = usePathname();
+  const { state } = useGame();
+
+  const nation = state.nations.find(n => n.id === state.selectedNationId);
 
   return (
     <div
@@ -54,7 +58,7 @@ export function Sidebar({ className }: { className?: string }) {
     >
       <div className="flex h-14 items-center px-4 border-b border-gold/10">
         <Link href="/" className="flex items-center gap-2 font-bold text-gold">
-          <Shield className="h-6 w-6" />
+          <span className="text-xl">{nation?.flag || "🏴"}</span>
           {!collapsed && <span className="tracking-tighter">SOVEREIGN</span>}
         </Link>
       </div>

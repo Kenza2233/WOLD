@@ -7,17 +7,67 @@
    - Network:      http://192.168.0.2:3000
 
  ✓ Starting...
- ✓ Ready in 1785ms
+ ✓ Ready in 1929ms
  ○ Compiling / ...
- ✓ Compiled / in 5.6s (738 modules)
- GET / 200 in 6232ms
+ ✓ Compiled / in 2.1s (713 modules)
+ GET / 200 in 3402ms
  ○ Compiling /game/dashboard ...
- ✓ Compiled /game/dashboard in 1371ms (811 modules)
- GET /game/dashboard 200 in 1593ms
- GET /game/dashboard 200 in 61ms
- ✓ Compiled /game/economy in 335ms (799 modules)
- GET /game/economy 200 in 445ms
- ✓ Compiled /game/military in 316ms (801 modules)
- GET /game/military 200 in 390ms
- ✓ Compiled /game/technology in 291ms (803 modules)
- GET /game/technology 200 in 359ms
+ ✓ Compiled /game/dashboard in 2.5s (809 modules)
+ GET /game/dashboard 200 in 2716ms
+ GET /game/dashboard 200 in 57ms
+ ○ Compiling /game/economy ...
+ ✓ Compiled /game/economy in 545ms (797 modules)
+ GET /game/economy 200 in 728ms
+ ○ Compiling /game/military ...
+ ✓ Compiled /game/technology in 2.4s (801 modules)
+ GET /game/technology 200 in 1309ms
+ GET /game/military 200 in 2564ms
+ ✓ Compiled in 520ms (381 modules)
+ ⨯ ./src/components/ui/badge.tsx:1:1
+Module not found: Can't resolve '@base-ui/react/merge-props'
+> 1 | import { mergeProps } from "@base-ui/react/merge-props"
+    | ^
+  2 | import { useRender } from "@base-ui/react/use-render"
+  3 | import { cva, type VariantProps } from "class-variance-authority"
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/TopBar.tsx
+ ⨯ ./src/components/ui/badge.tsx:1:1
+Module not found: Can't resolve '@base-ui/react/merge-props'
+> 1 | import { mergeProps } from "@base-ui/react/merge-props"
+    | ^
+  2 | import { useRender } from "@base-ui/react/use-render"
+  3 | import { cva, type VariantProps } from "class-variance-authority"
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/TopBar.tsx
+ ⨯ ./src/components/ui/badge.tsx:1:1
+Module not found: Can't resolve '@base-ui/react/merge-props'
+> 1 | import { mergeProps } from "@base-ui/react/merge-props"
+    | ^
+  2 | import { useRender } from "@base-ui/react/use-render"
+  3 | import { cva, type VariantProps } from "class-variance-authority"
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/TopBar.tsx
+ ⨯ ./src/components/ui/badge.tsx:1:1
+Module not found: Can't resolve '@base-ui/react/merge-props'
+> 1 | import { mergeProps } from "@base-ui/react/merge-props"
+    | ^
+  2 | import { useRender } from "@base-ui/react/use-render"
+  3 | import { cva, type VariantProps } from "class-variance-authority"
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/components/TopBar.tsx
