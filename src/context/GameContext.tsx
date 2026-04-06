@@ -7,11 +7,6 @@ import {
   MinisterPersonality,
   MinisterPortfolio,
   EnergyPlantStatus,
-  WarStatus,
-  ProjectStatus,
-  EventCategory,
-  EventSeverity,
-  VictoryType,
 } from "@/types/game";
 
 const STORAGE_KEY = "sovereign-save";
@@ -215,6 +210,7 @@ type GameAction =
   | { type: "UPDATE_BUDGET"; payload: Partial<GameState["budget"]> }
   | { type: "UPDATE_TAX_POLICY"; payload: Partial<GameState["taxPolicy"]> }
   | { type: "SET_NATION_ID"; payload: string }
+  | { type: "UPDATE_PRD_COUNTER"; payload: { eventId: string; counter: number } }
   | { type: "LOAD_GAME"; payload: GameState }
   | { type: "RESET_GAME" };
 
@@ -237,6 +233,14 @@ function gameReducer(state: GameState, action: GameAction): GameState {
       return { ...state, taxPolicy: { ...state.taxPolicy, ...action.payload } };
     case "SET_NATION_ID":
       return { ...state, selectedNationId: action.payload };
+    case "UPDATE_PRD_COUNTER":
+      return {
+        ...state,
+        prdCounters: {
+          ...state.prdCounters,
+          [action.payload.eventId]: action.payload.counter,
+        },
+      };
     case "LOAD_GAME":
       return action.payload;
     case "RESET_GAME":

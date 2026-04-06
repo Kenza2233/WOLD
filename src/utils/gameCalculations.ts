@@ -45,7 +45,7 @@ export function calculateBudgetRevenue(
  */
 export function calculateBudgetSpending(
   budget: BudgetAllocation,
-  economy: EconomyData,
+  _economy: EconomyData,
   nation: NationType
 ): number {
   const totalAllocation = Object.values(budget).reduce((a, b) => a + b, 0);
